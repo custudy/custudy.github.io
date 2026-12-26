@@ -13,17 +13,13 @@ website:
 #    background: primary
     left:
       - href: index.qmd
-#    right:
+    right:
 #      - href: https://news.custudy.org
 #        text: "News Letters"
 #      - href: https://pubs.custudy.org 
 #        text: "Publications"
-#      - text: "Data Repository"
-#        menu: 
-#        - href: https://data.custudy.org/resources.html
-#          text: "Public Data"
-#        - href: https://data.custudy.org/downloads.html
-#          text: "Data Download"
+      - text: "Data"
+        href: https://data.custudy.org/index.html
  
   page-footer:
     left: |
@@ -40,8 +36,8 @@ format:
   html:
     respect-user-color-scheme: true
     theme:
-      light: [cosmo, cus-light.scss]
-      dark: [cosmo, cus-dark.scss]
+      light: flatly
+      dark: cyborg
     style: styles.css
     date-format: "YYYY년 MM월 DD일"
 
