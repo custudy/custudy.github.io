@@ -12,7 +12,8 @@ website:
 #    search: false
 #    background: primary
     left:
-      - href: index.qmd
+      - text: Home
+        href: index.qmd
     right:
 #      - href: https://news.custudy.org
 #        text: "News Letters"
